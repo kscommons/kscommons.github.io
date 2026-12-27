@@ -1,2 +1,6 @@
 shots.py
 *.png
+!favicon.png
+!apple-touch-icon.png
+!og-default.png
+!ks-logo.png
